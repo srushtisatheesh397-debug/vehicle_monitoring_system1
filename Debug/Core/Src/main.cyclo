@@ -1,0 +1,17 @@
+../Core/Src/main.c:84:5:main	14
+../Core/Src/main.c:202:6:SystemClock_Config	3
+../Core/Src/main.c:252:13:MX_TIM2_Init	5
+../Core/Src/main.c:302:13:MX_TIM4_Init	4
+../Core/Src/main.c:344:13:MX_GPIO_Init	1
+../Core/Src/main.c:393:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:402:13:Vehicle_Update	5
+../Core/Src/main.c:436:6:LCD_Enable	1
+../Core/Src/main.c:445:6:LCD_SendNibble	1
+../Core/Src/main.c:463:6:LCD_Command	1
+../Core/Src/main.c:474:6:LCD_Data	1
+../Core/Src/main.c:483:6:LCD_Init	1
+../Core/Src/main.c:507:6:LCD_String	2
+../Core/Src/main.c:517:6:LCD_SetCursor	2
+../Core/Src/main.c:528:13:LCD_WriteLine	4
+../Core/Src/main.c:548:6:LCD_Display	7
+../Core/Src/main.c:612:6:Error_Handler	1
